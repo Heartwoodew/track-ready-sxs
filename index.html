@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>Track Ready SxS</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="/track-ready-sxs/favicon.ico"/><style id="track-ready-root">
+html, body, #root { height: 100%; height: 100dvh; max-height: 100dvh; }
+html, body { overflow: hidden; overscroll-behavior: none; }
+body { background-color: #101210; touch-action: pan-y; -webkit-text-size-adjust: 100%; }
+#root { display: flex; flex-direction: column; flex: 1; min-height: 0; overflow: hidden; }
+</style><meta name="theme-color" content="#101210" /><script id="track-ready-sxs-build">
+(function () {
+  var CURRENT = "20261129213146-a2c2e79a";
+  var FLAG = "track-ready-sxs-build-reload";
+  function rootUrl() {
+    var base = document.querySelector("base");
+    if (base && base.href) {
+      var href = base.href;
+      return href.charAt(href.length - 1) === "/" ? href : href + "/";
+    }
+    var path = location.pathname || "/";
+    var prefix = "/track-ready-sxs";
+    if (path === prefix || path.indexOf(prefix + "/") === 0) return prefix + "/";
+    return "/";
+  }
+  fetch(rootUrl() + "build.json?_=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data || !data.id || data.id === CURRENT) {
+        try { sessionStorage.removeItem(FLAG); } catch (e) {}
+        return;
+      }
+      try {
+        if (sessionStorage.getItem(FLAG) === data.id) return;
+        sessionStorage.setItem(FLAG, data.id);
+      } catch (e) {}
+      var url = new URL(location.href);
+      url.searchParams.set("trb", data.id);
+      location.replace(url.toString());
+    })
+    .catch(function () {});
+})();
+</script>
+</head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="/track-ready-sxs/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/__common-114c8a609dad42bcfd9e4188aadb4bbd.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/entry-f4a15982e8954344a44aa5a02068a397.js" defer></script>
+</body>
+</html>
