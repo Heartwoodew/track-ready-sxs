@@ -23,14 +23,21 @@
         flex: 1;
       }
     </style>
-  <link rel="icon" href="/track-ready-sxs/favicon.ico"/><style id="track-ready-root">
+  <link rel="icon" href="/track-ready-sxs/favicon.ico"/>
+<style id="track-ready-root">
+
 html, body, #root { height: 100%; height: 100dvh; max-height: 100dvh; }
+
 html, body { overflow: hidden; overscroll-behavior: none; }
+
 body { background-color: #101210; touch-action: pan-y; -webkit-text-size-adjust: 100%; }
+
 #root { display: flex; flex-direction: column; flex: 1; min-height: 0; overflow: hidden; }
-</style><meta name="theme-color" content="#101210" /><script id="track-ready-sxs-build">
+
+</style>
+<meta name="theme-color" content="#101210" /><script id="track-ready-sxs-build">
 (function () {
-  var CURRENT = "20261129213146-a2c2e79a";
+  var CURRENT = "20261129215253-6743e0f1";
   var FLAG = "track-ready-sxs-build-reload";
   function rootUrl() {
     var base = document.querySelector("base");
@@ -61,6 +68,20 @@ body { background-color: #101210; touch-action: pan-y; -webkit-text-size-adjust:
     .catch(function () {});
 })();
 </script>
+
+
+<link rel="manifest" href="/track-ready-sxs/manifest.webmanifest" />
+
+<meta name="mobile-web-app-capable" content="yes" />
+
+<meta name="apple-mobile-web-app-capable" content="yes" />
+
+<meta name="apple-mobile-web-app-title" content="Track Ready SxS" />
+
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+<link rel="apple-touch-icon" href="/track-ready-sxs/apple-touch-icon.png" />
+
 </head>
 
   <body>
@@ -68,6 +89,22 @@ body { background-color: #101210; touch-action: pan-y; -webkit-text-size-adjust:
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/track-ready-sxs/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/__common-114c8a609dad42bcfd9e4188aadb4bbd.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/entry-f4a15982e8954344a44aa5a02068a397.js" defer></script>
+  <script src="/track-ready-sxs/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/__common-bfbb2856565421ebf57e80244cf6bf01.js" defer></script><script src="/track-ready-sxs/_expo/static/js/web/entry-c5d6c489dac6f880bd70a5c77d3eea5e.js" defer></script>
+
+
+<script id="track-ready-sxs-pwa">
+
+if ('serviceWorker' in navigator) {
+
+  window.addEventListener('load', function () {
+
+    navigator.serviceWorker.register('/track-ready-sxs/sw.js', { scope: '/track-ready-sxs/' }).catch(function () {});
+
+  });
+
+}
+
+</script>
+
 </body>
 </html>
