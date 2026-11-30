@@ -1,6 +1,6 @@
 const PREFIX = '/track-ready-sxs';
 
-const CACHE = 'track-ready-sxs-offline-v1';
+const CACHE = 'track-ready-sxs-offline-v2';
 
 const PRECACHE = [
 
