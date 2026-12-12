@@ -1,12 +1,13 @@
 {
+  "id": "/track-ready-sxs/",
   "name": "Track Ready SxS",
   "short_name": "Track Ready SxS",
   "description": "SxS setup, Handling Wizard, and phone Ride Test.",
   "start_url": "/track-ready-sxs/",
   "scope": "/track-ready-sxs/",
   "display": "standalone",
-  "background_color": "#0E0C0A",
-  "theme_color": "#0E0C0A",
+  "background_color": "#0F1215",
+  "theme_color": "#0F1215",
   "icons": [
     {
       "src": "/track-ready-sxs/favicon-192.png",
@@ -18,7 +19,13 @@
       "src": "/track-ready-sxs/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/track-ready-sxs/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
