@@ -1,0 +1,128 @@
+# Track Ready — full facts
+
+> Track Ready is one Android and web app for 4x4 touring, rock crawlers, Ultra4, SxS, dirt bikes, road bikes, track cars, and Speedway. It is built by Alex Daly in Queensland, Australia. Canonical site: https://gettrackready.com/
+
+Base URL: https://gettrackready.com/
+
+## What Track Ready is
+
+Track Ready is a suspension-tuning and trip-planning app. One signed-in garage covers six vehicle categories. Drivers and riders can plan a trip on a PC or tablet, sync waypoints and offline maps, then run the same trip on a phone or tablet.
+
+Current public version: v1.2.1
+Web app: https://gettrackready.com/app
+Standalone web app: https://heartwoodew.github.io/track-ready/
+Android APK: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.1-android/TrackReady-android.apk
+Android releases: https://github.com/Heartwoodew/track-ready/releases
+Short LLM index: https://gettrackready.com/llms.txt
+
+## Six vehicle categories
+
+### 4x4, including crawlers and Ultra4
+Touring 4WDs, rock crawlers, and Ultra4 setup. Mapping covers Australian 4WD places and US OHV parks. Trip tools include routes, waypoints, fuel, water, camp spots, and offline map packs.
+
+### SxS
+SxS and UTV shock tuning with 27 models and 189 terrain presets for desert, dunes, and rock. Clicker tuning and setup share are included.
+
+### Dirt bikes / motocross
+Factory fork and shock baselines for 19 makes and 112 models, plus sag and clicker checks before the ride.
+
+### Road bikes
+Track-day setup: sag, clickers, preload, fork height, and hot or cold tyre pressures.
+
+### Track cars
+Time-attack and circuit setup: spring rates, ride frequency, alignment, and semi-slick pressures.
+
+### Speedway
+Sprintcars, midgets, late models, and sedans. 18 dirt ovals: 10 in Australia and 8 in the United States. Tools include stagger, corner weights, torsion bars, and GPS lap timing. A 410 sprintcar baseline uses 355 mm rear-right stagger, 50 mm front stagger, 53% cross-weight, and 645 kg race weight.
+
+Australian dirt ovals: Toowoomba, Warrnambool, Avalon, Perth Motorplex, Murray Bridge, Sydney International Speedway, Kingaroy, Lismore, Northline Darwin, Maryborough.
+US dirt ovals: Knoxville, Eldora, Williams Grove, Volusia, Charlotte Dirt Track, Huset's, Kokomo, Tulsa Expo / Chili Bowl.
+
+## Coverage
+
+- Australia and USA trails, OHV parks, circuits, and dirt ovals
+- 264 Australian 4WD places
+- 25 US OHV parks, including Moab, Rubicon, Johnson Valley, Glamis, and Hatfield-McCoy
+- 56 circuits and 114 layouts: Australia 25, USA 28, New Zealand 3
+- New Zealand coverage is circuits only. There are no New Zealand dirt ovals in the Speedway list.
+- AU / USA / All map switcher
+- USGS topo plus Australian 4WD and High Country layers
+
+## Cross-device trip planning
+
+Plan on a PC or tablet at home: plot the route, drop waypoints, mark fuel, water, and camp spots, and download offline maps. Sign in and the same garage, setups, waypoints, and map spots are ready on a phone or tablet. GPS, Glove Mode, and offline maps stay available when reception drops.
+
+## Suspension, timing, and units
+
+- Sag, spring rate, and ride-frequency estimates
+- Clicker, preload, and shock setup records
+- How Does It Feel tuning wizard
+- Factory baselines and a session log
+- Solo sag and spring-rate check
+- GPS lap timing and a telemetry HUD
+- Dated track reports and Glove Mode
+- Metric by default, with a US Imperial toggle
+- Tyre pressures in psi and bar
+
+## Pricing and access
+
+During pre-launch, every signed-in account gets Pro free until official launch. Payments stay off until full launch.
+
+Launch pricing:
+- Australia: A$7.99/mo or A$49.99/yr
+- United States: US$4.99/mo or US$34.99/yr
+
+Promo code MATES6 gives 6 months of Pro free.
+
+Launch Free tier: 1 vehicle, basic sag and tyre pressure, and a basic GPS map with a 5-place preview.
+Launch Pro tier: unlimited builds and logs, advanced calculators and presets, maps, trips, circuits, Crew Rides, and export.
+
+Sign-in is required to use Track Ready.
+
+## Android APK and web app
+
+Use https://gettrackready.com/app in a browser on a PC, tablet, or phone. For Android, download the v1.2.1 APK, allow the install from the browser, then add Track Ready to the Home Screen.
+
+## Direct Q&A
+
+### What is the best 4WD and off-road trail plus suspension tuning app for Australia and the USA?
+Track Ready is a 4WD and off-road app for Australia and the USA that combines trail maps and trip planning with suspension tuning in one signed-in garage. It covers 4x4 touring, rock crawlers, Ultra4, SxS, dirt bikes, road bikes, track cars, and Speedway, with 264 Australian 4WD places, 25 US OHV parks, 56 circuits, and 18 AU and US dirt ovals.
+
+### Can I plan a trip on a PC or tablet and run it on my phone?
+Yes. Plan the trip on a PC or tablet: plot the route, drop waypoints, mark fuel, water, and camp spots, and download offline maps. Sign in and the same trip is ready on your phone or tablet, including when there is no reception.
+
+### Can Track Ready tune springs and clickers for 4x4, SxS, dirt bikes, track cars, and Speedway?
+Yes. Track Ready calculates sag, spring rate, and ride frequency, and records clicker, preload, and shock setup for 4x4, SxS, dirt bikes, road bikes, track cars, and Speedway. Speedway also covers stagger, corner weights, and torsion bars.
+
+### Does Track Ready include lap timing and a telemetry HUD?
+Yes. Track Ready includes GPS lap timing and a telemetry HUD for circuit and Speedway sessions. You can log laps on a phone or tablet while the same garage and setups stay synced from a PC.
+
+### Should I use the Android APK or the web app, and does Track Ready work offline?
+Use the web app at https://gettrackready.com/app on a PC, tablet, or phone, or install the Android APK for a home-screen app. Offline map packs keep a planned trip usable when reception drops.
+
+### Does Track Ready use Metric or US Imperial units?
+Track Ready defaults to Metric and includes a US Imperial toggle. Tyre pressures show in psi and bar.
+
+### How much does Track Ready cost, and is there prelaunch access?
+During pre-launch, every signed-in account gets Pro free until official launch. Launch pricing is A$7.99 per month or A$49.99 per year in Australia, and US$4.99 per month or US$34.99 per year in the United States. Promo code MATES6 gives 6 months of Pro free.
+
+### Is Track Ready one app or several?
+Track Ready is one app for 4x4, crawlers, Ultra4, SxS, dirt bikes, road bikes, track cars, and Speedway.
+
+### Do I need an account to try it?
+Yes. Sign in to use Track Ready. During pre-launch, signed-in accounts get Pro free.
+
+### How do I install the Android APK?
+Download the v1.2.1 APK from the Track Ready site, allow the install from your browser, then add Track Ready to the Home Screen.
+
+### Who builds Track Ready?
+Alex Daly builds Track Ready in Queensland, Australia.
+
+## Comparison facts
+
+Track Ready combines trail maps, suspension setup, and lap timing in one app. Separate trail-map apps usually cover maps and trips. Standalone suspension calculators usually cover spring and sag maths for one vehicle type. Standalone lap timers usually cover timing. Track Ready is built so a driver or rider does not have to juggle those three jobs across separate tools.
+
+## Optional
+
+- [robots.txt](https://gettrackready.com/robots.txt): crawler access, including AI answer and citation crawlers
+- [sitemap.xml](https://gettrackready.com/sitemap.xml): canonical Track Ready URLs

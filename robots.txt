@@ -1,4 +1,31 @@
+# Track Ready welcomes search crawlers and AI answer/citation crawlers.
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
 Sitemap: https://gettrackready.com/sitemap.xml
+Sitemap: https://gettrackready.com/llms.txt
+
+# Machine-readable summaries for AI systems:
+# https://gettrackready.com/llms.txt
+# https://gettrackready.com/llms-full.txt
