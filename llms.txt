@@ -11,7 +11,7 @@ Track Ready combines trail maps, cross-device trip planning, suspension setup, a
 - [Track Ready overview](https://gettrackready.com/): Product summary, six vehicle categories, trip planning, comparison, pricing, and FAQ
 - [Full Track Ready facts](https://gettrackready.com/llms-full.txt): Complete machine-readable facts, coverage, pricing, and Q&A
 - [Track Ready web app](https://gettrackready.com/app): Browser app for PC, tablet, and phone
-- [Android APK v1.2.1](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.1-android/TrackReady-android.apk): Direct Android install file
+- [Android APK v1.2.2](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.2-android/TrackReady-android.apk): Direct Android install file
 - [Android releases](https://github.com/Heartwoodew/track-ready/releases): APK release notes and downloads
 - [Sitemap](https://gettrackready.com/sitemap.xml): Canonical URLs for this site
 
