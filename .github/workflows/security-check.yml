@@ -1,0 +1,106 @@
+name: Security check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  html-security-headers:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify HTML CSP, referrer policy, and GoatCounter
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import sys
+
+          REQUIRED_CSP = (
+              "object-src 'none'",
+              "base-uri 'self'",
+              "upgrade-insecure-requests",
+              "https://gc.zgo.at",
+              "https://trackready.goatcounter.com",
+          )
+          GOATCOUNTER_SRC = "//gc.zgo.at/count.js"
+          GOATCOUNTER_ENDPOINT = "https://trackready.goatcounter.com/count"
+          REFERRER = "strict-origin-when-cross-origin"
+
+          class HeadParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.in_head = False
+                  self.csp = None
+                  self.referrer = None
+                  self.goatcounter = False
+
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "head":
+                      self.in_head = True
+                      return
+                  if not self.in_head:
+                      return
+                  if tag == "meta":
+                      http_equiv = (attrs.get("http-equiv") or "").lower()
+                      name = (attrs.get("name") or "").lower()
+                      if http_equiv == "content-security-policy":
+                          self.csp = attrs.get("content") or ""
+                      if name == "referrer":
+                          self.referrer = attrs.get("content") or ""
+                  if tag == "script":
+                      src = attrs.get("src") or ""
+                      endpoint = attrs.get("data-goatcounter") or ""
+                      if GOATCOUNTER_SRC in src and endpoint == GOATCOUNTER_ENDPOINT:
+                          self.goatcounter = True
+
+              def handle_endtag(self, tag):
+                  if tag == "head":
+                      self.in_head = False
+
+          pages = sorted(Path(".").rglob("*.html"))
+          pages = [p for p in pages if ".git" not in p.parts]
+          if not pages:
+              print("No HTML pages found")
+              sys.exit(1)
+
+          failed = False
+          for page in pages:
+              parser = HeadParser()
+              parser.feed(page.read_text(encoding="utf-8"))
+              errors = []
+              if not parser.csp:
+                  errors.append("missing meta Content-Security-Policy")
+              else:
+                  csp = parser.csp
+                  if "frame-ancestors" in csp:
+                      errors.append("meta CSP must not include frame-ancestors")
+                  for token in REQUIRED_CSP:
+                      if token not in csp:
+                          errors.append(f"CSP missing {token}")
+              if parser.referrer != REFERRER:
+                  errors.append(
+                      "missing or incorrect meta referrer "
+                      f"(expected {REFERRER!r}, got {parser.referrer!r})"
+                  )
+              if not parser.goatcounter:
+                  errors.append("missing GoatCounter snippet")
+              if errors:
+                  failed = True
+                  print(f"{page}:")
+                  for error in errors:
+                      print(f"  - {error}")
+              else:
+                  print(f"{page}: ok")
+
+          sys.exit(1 if failed else 0)
+          PY
