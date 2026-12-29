@@ -8,10 +8,10 @@ Base URL: https://gettrackready.com/
 
 Track Ready is a suspension-tuning and trip-planning app. One signed-in garage covers six vehicle categories. Drivers and riders can plan a trip on a PC or tablet, sync waypoints and offline maps, then run the same trip on a phone or tablet.
 
-Current public version: v1.2.4
+Current public version: v1.2.5
 Web app: https://gettrackready.com/app
 Standalone web app: https://heartwoodew.github.io/track-ready/
-Android APK: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.4-android/TrackReady-android.apk
+Android APK: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-android/TrackReady-android.apk
 Android releases: https://github.com/Heartwoodew/track-ready/releases
 Short LLM index: https://gettrackready.com/llms.txt
 
@@ -81,7 +81,7 @@ Sign-in is required to use Track Ready.
 
 ## Android APK and web app
 
-Use https://gettrackready.com/app in a browser on a PC, tablet, or phone. For Android, download the v1.2.4 APK, allow the install from the browser, then add Track Ready to the Home Screen.
+Use https://gettrackready.com/app in a browser on a PC, tablet, or phone. For Android, download the v1.2.5 APK, allow the install from the browser, then add Track Ready to the Home Screen.
 
 ## Direct Q&A
 
@@ -113,7 +113,7 @@ Track Ready is one app for 4x4, crawlers, Ultra4, SxS, dirt bikes, road bikes, t
 Yes. Sign in to use Track Ready. During pre-launch, signed-in accounts get Pro free.
 
 ### How do I install the Android APK?
-Download the v1.2.4 APK from the Track Ready site, allow the install from your browser, then add Track Ready to the Home Screen.
+Download the v1.2.5 APK from the Track Ready site, allow the install from your browser, then add Track Ready to the Home Screen.
 
 ### Who builds Track Ready?
 Alex Daly builds Track Ready in Queensland, Australia.
