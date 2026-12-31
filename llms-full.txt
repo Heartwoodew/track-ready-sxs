@@ -12,6 +12,9 @@ Current public version: v1.2.5
 Web app: https://gettrackready.com/app
 Standalone web app: https://heartwoodew.github.io/track-ready/
 Android APK: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-android/TrackReady-android.apk
+Windows installer: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-windows/TrackReady-Setup-1.2.5.exe
+Windows portable version: https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-windows/TrackReady-Portable-1.2.5.exe
+Windows install tip: Windows may show an "unknown publisher" warning: choose More info, then Run anyway.
 Android releases: https://github.com/Heartwoodew/track-ready/releases
 Short LLM index: https://gettrackready.com/llms.txt
 
