@@ -11,9 +11,9 @@ Track Ready combines trail maps, cross-device trip planning, suspension setup, a
 - [Track Ready overview](https://gettrackready.com/): Product summary, six vehicle categories, trip planning, comparison, pricing, and FAQ
 - [Full Track Ready facts](https://gettrackready.com/llms-full.txt): Complete machine-readable facts, coverage, pricing, and Q&A
 - [Track Ready web app](https://gettrackready.com/app): Browser app for PC, tablet, and phone
-- [Android APK v1.2.5](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-android/TrackReady-android.apk): Direct Android install file
-- [Download for Windows](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-windows/TrackReady-Setup-1.2.5.exe): Windows 64-bit installer
-- [Portable version](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.5-windows/TrackReady-Portable-1.2.5.exe): Windows 64-bit portable app. Windows may show an "unknown publisher" warning: choose More info, then Run anyway.
+- [Android APK v1.2.6](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.6-android/TrackReady-android.apk): Direct Android install file
+- [Download for Windows](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.6-windows/TrackReady-Setup-1.2.6.exe): Windows 64-bit installer
+- [Portable version](https://github.com/Heartwoodew/track-ready/releases/download/v1.2.6-windows/TrackReady-Portable-1.2.6.exe): Windows 64-bit portable app. Windows may show an "unknown publisher" warning: choose More info, then Run anyway.
 - [Android releases](https://github.com/Heartwoodew/track-ready/releases): APK release notes and downloads
 - [Sitemap](https://gettrackready.com/sitemap.xml): Canonical URLs for this site
 
